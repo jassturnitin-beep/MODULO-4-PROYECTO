@@ -1,0 +1,29 @@
+// Variables de color
+$amarillo: #ffc107;
+$rojo: #dc3545;
+$verde: #28a745;
+
+// Mixin reutilizable
+@mixin caja($m:1rem, $p:1rem, $bg:#fff, $color:#212529) {
+  margin: $m;
+  padding: $p;
+  background-color: $bg;
+  color: $color;
+  border-radius: .5rem;
+}
+
+// Uso del mixin en banner y cards
+.banner {
+  @include caja(0, 3rem, $verde, #fff);
+  background-image: url('../img/img1.jpg');
+  background-size: cover;
+  background-position: center;
+  .lead { opacity: .95; }
+}
+
+// Estados del botón del modal
+#btnModal {
+  &.disabled, &:disabled { background-color: $rojo; border-color: $rojo; cursor: not-allowed; }
+}
+
+.card { @include caja(0, 1rem, #fff, inherit); box-shadow: 0 0.5rem 1rem rgba(0,0,0,.05); }

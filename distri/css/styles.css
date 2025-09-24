@@ -1,0 +1,5 @@
+/* styles.css generado (compilado desde scss/styles.scss) */
+.banner{margin:0;padding:3rem;background-color:#28a745;color:#fff;border-radius:.5rem;background-image:url('../img/img1.jpg');background-size:cover;background-position:center}
+.banner .lead{opacity:.95}
+#btnModal.disabled,#btnModal:disabled{background-color:#dc3545;border-color:#dc3545;cursor:not-allowed}
+.card{margin:0;padding:1rem;background-color:#fff;color:inherit;border-radius:.5rem;box-shadow:0 0.5rem 1rem rgba(0,0,0,.05)}

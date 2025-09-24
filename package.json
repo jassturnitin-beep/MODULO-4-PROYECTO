@@ -1,0 +1,14 @@
+{
+  "name": "proyecto-modulo4",
+  "version": "1.0.0",
+  "description": "Bootstrap + jQuery + Sass + NPM Scripts",
+  "scripts": {
+    "scss": "node-sass -o css/ scss/",
+    "watch:scss": "npm run scss -- --watch",
+    "copy": "mkdir -p distri && cp -r index.html css js img distri/",
+    "build": "npm run scss && npm run copy"
+  },
+  "devDependencies": {
+    "node-sass": "^9.0.0"
+  }
+}
